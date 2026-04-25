@@ -1,0 +1,2 @@
+hi hello sri 
+printing hello world is my first c program
